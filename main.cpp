@@ -2,7 +2,7 @@
  // #include "GameMechanics.h"
 using namespace std;
 
-//test comment 1
+//test comment 3
 int main() {
    /* GameMechanics gameStart;
     gameStart.startGame(); */
