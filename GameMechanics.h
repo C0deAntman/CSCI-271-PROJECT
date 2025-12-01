@@ -3,19 +3,18 @@
 
 #include <iostream>
 #include <cmath>
+#include <cstdlib>
 
 using namespace std;
 
-int fDiceRoll(){
+int DiceRoll(){
     int diceRoll = rand() % 6 + 1;
     return diceRoll;
 }
-int sDiceRoll(){
-    int diceRoll = rand() % 6 + 1;
-}
+
 int sumDiceRolls(int diceOne, int diceTwo){
     int sum = diceOne + diceTwo;
-    cout << "The sum of the dice rolls is: " << sum << endl;
+    return sum;
 }
 
 bool checkDouble(int diceOne, int diceTwo){
