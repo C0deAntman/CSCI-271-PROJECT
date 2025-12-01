@@ -29,12 +29,10 @@ cin >> p1;
 cout << "Enter Your Name Player 2: ";
 cin >> p2;
     
-cout << "Player 1 is: " << p1 << " and Player 2 is: " << p2 << endl;
-// random for loop    
-/*for (int i{1}; i < 20; i++){
-    
-}*/
-//round counter
+cout << "\nPlayer 1 is: " << p1 << " and Player 2 is: " << p2 << endl;
+
+
+//game loop
 do {
     cout << "\nRound: "<< r_counter << " \n";
     cout << "Player Scores -> " << p1 << ": " << sum_p1 << " | " << p2 << ": " << sum_p2 << endl;
@@ -77,7 +75,7 @@ do {
     }
     cout << endl;
     cout << "------------------------" << endl;
-    cout << p2 << "'s turn. Rolling the dice...\n";
+    
     // end of player one code 
 
     //player 2 turn
